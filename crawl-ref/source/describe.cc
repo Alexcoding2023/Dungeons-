@@ -7683,7 +7683,7 @@ static string _describe_talisman_form(transformation form_type)
     if (form_type == transformation::walking_scroll)
         _maybe_populate_form_table(items, _get_scroll_skill_boost, "Spell Skill Boost", skill, 0, false, true, 10, true);
     if (form_type == transformation::fortress_crab)
-        _maybe_populate_form_table(items, bind(&Form::get_effect_size, form, placeholders::_1), "Rust Breath Size", skill, 0, false, false);
+        _maybe_populate_form_table(items, bind(&Form::get_effect_size, form, placeholders::_1), "Breath Size", skill, 0, false, false);
     if (form_type == transformation::medusa)
     {
         _maybe_populate_form_table(items, bind(&Form::get_effect_size, form, placeholders::_1), "Tendril targets", skill, 0, false, false, 10, true);
@@ -7704,7 +7704,7 @@ static string _describe_talisman_form(transformation form_type)
         }
 
         // Enforce a minimum column size, but otherwise space just a little apart
-        max_size = max(6, max_size + 3);
+        max_size = max(6, max_size + 2);
 
         if (i > 0)
             max_size += column_width[i - 1];
